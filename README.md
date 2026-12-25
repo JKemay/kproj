@@ -2,6 +2,10 @@
 
 A personal, invite-only K-pop media archive. Also a hands-on AWS learning sandbox.
 
+**Status: offline.** The AWS backend is shut down, so the live site shows an offline page.
+To bring it back, set up the backend again (see `infra/README.md`), update the `NEXT_PUBLIC_*`
+settings, and set `ARCHIVE_OFFLINE` to `false` in `web/src/lib/offline.ts`.
+
 ## Architecture
 
 ```
